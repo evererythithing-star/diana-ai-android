@@ -1,6 +1,6 @@
 {
   "appId": "com.dianatech.dianaai",
   "appName": "DIANA AI",
-  "webDir": "web",
+  "webDir": ".",
   "bundledWebRuntime": false
 }
